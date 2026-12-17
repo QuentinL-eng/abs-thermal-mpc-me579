@@ -1,0 +1,28 @@
+{
+  "spatial_residual_poly4_zn_coef": [
+    -5.6108624145604615,
+    11.046399179118872,
+    8.519254181012704,
+    -19.103610636573453,
+    -10.545291749445552
+  ],
+  "residual_fit_sources": {
+    "mpc110_n_coupons": 6,
+    "pm110_n_coupons": 1,
+    "n_settled_frames": 177
+  },
+  "crack_locations_measured": {
+    "bed_crack_mm": [
+      26.0,
+      28.2
+    ],
+    "bed_crack_median_mm": 27.2,
+    "bed_separated_frac": "11/11",
+    "top_crack_mm": [
+      34.5,
+      39.5
+    ],
+    "top_crack_median_mm": 36.8,
+    "top_separated_frac": "0/11"
+  }
+}

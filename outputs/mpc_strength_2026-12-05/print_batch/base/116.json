@@ -1,0 +1,17 @@
+{
+  "visible_number": "116",
+  "collector_specimen_id": "T116",
+  "source_file": "/Users/quentinlynch/Downloads/Tensile Type V (5) (1).STL",
+  "source_sha256": "f5805c6bf493195fc85309be823ab8c90b46b92174e86d03bbce0b18ee46130b",
+  "stl_sha256": "1bbb7e4ed5ed92c3d8b33a06e5904d75b5299b0935572aa9f308e027172d655a",
+  "recess_depth_mm": 0.6,
+  "digit_height_mm": 5.0,
+  "stroke_mm": 0.55,
+  "face": "positive Z in original STL",
+  "orientation": "correct_not_mirrored",
+  "grips": "both ends",
+  "warning": "Preview in slicer; ID is not reserved until collector accepts it.",
+  "batch_id": "B20261206C",
+  "batch_specimen_id": "B20261206C_T116",
+  "condition": "baseline"
+}

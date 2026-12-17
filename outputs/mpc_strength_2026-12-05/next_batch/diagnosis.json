@@ -1,0 +1,308 @@
+{
+ "waist_bias_const": 1.5499999999999998,
+ "waist_bias_mpc": 6.5,
+ "neck_low_gain_pred": 23.357534024087755,
+ "neck_low_gain_real": 22.0,
+ "neck_high_gain_pred": 22.69959653540812,
+ "neck_high_gain_real": 21.400000000000006,
+ "regressions": {
+  "rel ~ flow": {
+   "flow": [
+    1.54734,
+    [
+     0.95576,
+     2.13892
+    ],
+    0.0
+   ],
+   "r2": 0.551,
+   "n": 25
+  },
+  "rel ~ flow + dw2": {
+   "flow": [
+    1.08007,
+    [
+     0.49846,
+     1.66167
+    ],
+    0.0009
+   ],
+   "dw2": [
+    -9e-05,
+    [
+     -0.00018,
+     -1e-05
+    ],
+    0.0366
+   ],
+   "r2": 0.691,
+   "n": 25
+  },
+  "rel ~ flow + dw2 + neck": {
+   "flow": [
+    0.95511,
+    [
+     0.29074,
+     1.61949
+    ],
+    0.007
+   ],
+   "dw2": [
+    -0.00011,
+    [
+     -0.0002,
+     -1e-05
+    ],
+    0.0305
+   ],
+   "neck": [
+    0.00161,
+    [
+     -0.00105,
+     0.00426
+    ],
+    0.2215
+   ],
+   "r2": 0.71,
+   "n": 25
+  },
+  "rel ~ flow + T_waist": {
+   "flow": [
+    1.13,
+    [
+     0.50989,
+     1.75012
+    ],
+    0.001
+   ],
+   "T_waist": [
+    0.00286,
+    [
+     -0.00019,
+     0.0059
+    ],
+    0.0646
+   ],
+   "r2": 0.646,
+   "n": 25
+  },
+  "rel ~ flow + dw2 + mpc": {
+   "flow": [
+    0.87531,
+    [
+     0.18737,
+     1.56325
+    ],
+    0.0151
+   ],
+   "dw2": [
+    -0.00013,
+    [
+     -0.00024,
+     -1e-05
+    ],
+    0.0335
+   ],
+   "mpc": [
+    0.04298,
+    [
+     -0.02463,
+     0.11059
+    ],
+    0.2004
+   ],
+   "r2": 0.712,
+   "n": 25
+  },
+  "flow1.10 only: rel ~ T_waist": {
+   "T_waist": [
+    -0.00215,
+    [
+     -0.01065,
+     0.00634
+    ],
+    0.5802
+   ],
+   "n": 11
+  },
+  "flow1.10 only: rel ~ neck": {
+   "neck": [
+    0.00138,
+    [
+     -0.00164,
+     0.00441
+    ],
+    0.3269
+   ],
+   "n": 11
+  },
+  "flow1.10 only: rel ~ mpc": {
+   "mpc": [
+    0.03547,
+    [
+     -0.04231,
+     0.11324
+    ],
+    0.3292
+   ],
+   "n": 11
+  },
+  "B20261119A: rel ~ flow + fanc + dw2": {
+   "flow": [
+    1.32841,
+    [
+     0.03875,
+     2.61807
+    ],
+    0.0438
+   ],
+   "fanc": [
+    -0.0098,
+    [
+     -0.02307,
+     0.00347
+    ],
+    0.1435
+   ],
+   "dw2": [
+    -7e-05,
+    [
+     -0.00019,
+     4e-05
+    ],
+    0.2014
+   ],
+   "r2": 0.32,
+   "n": 46
+  },
+  "B20261119A: rel ~ flow + fanc + dw2 + T_end": {
+   "flow": [
+    1.48034,
+    [
+     -0.00677,
+     2.96744
+    ],
+    0.051
+   ],
+   "fanc": [
+    -0.01204,
+    [
+     -0.0311,
+     0.00701
+    ],
+    0.209
+   ],
+   "dw2": [
+    -9e-05,
+    [
+     -0.0002,
+     1e-05
+    ],
+    0.0791
+   ],
+   "T_end": [
+    -0.00183,
+    [
+     -0.00786,
+     0.0042
+    ],
+    0.5432
+   ],
+   "r2": 0.328,
+   "n": 46
+  }
+ },
+ "waist_target_realised": 200.36759999999998,
+ "predicted_realised_zone_T": {
+  "baseline": {
+   "neck_low": 140.3,
+   "waist": 195.5,
+   "neck_high": 144.0,
+   "model_neck_low": 136.5,
+   "model_waist": 197.2,
+   "model_neck_high": 151.5
+  },
+  "bc110": {
+   "neck_low": 140.0,
+   "waist": 200.2,
+   "neck_high": 145.8,
+   "model_neck_low": 140.9,
+   "model_waist": 201.6,
+   "model_neck_high": 156.0
+  },
+  "mpc110": {
+   "neck_low": 162.0,
+   "waist": 195.2,
+   "neck_high": 167.1,
+   "model_neck_low": 164.3,
+   "model_waist": 201.7,
+   "model_neck_high": 178.7
+  },
+  "pc110": {
+   "neck_low": 140.1,
+   "waist": 200.3,
+   "neck_high": 145.9,
+   "model_neck_low": 141.0,
+   "model_waist": 201.7,
+   "model_neck_high": 156.1
+  },
+  "pm110": {
+   "neck_low": 162.0,
+   "waist": 200.6,
+   "neck_high": 167.4,
+   "model_neck_low": 164.3,
+   "model_waist": 207.1,
+   "model_neck_high": 179.0
+  }
+ },
+ "power": [
+  {
+   "contrast": "pm110 vs pc110 (neck heating at fan 5)",
+   "n_a": 5,
+   "n_b": 5,
+   "mde_pct": 11.4
+  },
+  {
+   "contrast": "mpc110 vs bc110 (replicate)",
+   "n_a": 5,
+   "n_b": 4,
+   "mde_pct": 12.3
+  },
+  {
+   "contrast": "neck heating main effect (pm+mpc vs pc+bc)",
+   "n_a": 10,
+   "n_b": 9,
+   "mde_pct": 7.7
+  },
+  {
+   "contrast": "fan 5 vs fan 12 main effect (pc+pm vs bc+mpc)",
+   "n_a": 10,
+   "n_b": 9,
+   "mde_pct": 7.7
+  },
+  {
+   "contrast": "neck heating, pooled with B20261206C (+6 mpc, +5 bc)",
+   "n_a": 16,
+   "n_b": 14,
+   "mde_pct": 6.0
+  },
+  {
+   "contrast": "any flow-1.10 arm vs baseline",
+   "n_a": 5,
+   "n_b": 3,
+   "mde_pct": 13.8
+  },
+  {
+   "contrast": "best new arm vs B20261206C MPC (cross-batch)",
+   "n_a": 5,
+   "n_b": 6,
+   "mde_pct": 10.7
+  },
+  {
+   "contrast": "33 per arm (size the report quoted for a 3 % effect)",
+   "n_a": 33,
+   "n_b": 33,
+   "mde_pct": 3.9
+  }
+ ]
+}

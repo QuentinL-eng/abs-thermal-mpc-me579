@@ -1,0 +1,71 @@
+{
+ "best_constant_setting": {
+  "nozzle_c": 256.0,
+  "fan_pct": 12.0,
+  "flow": 1.1
+ },
+ "T_ref_c": 201.6254301053469,
+ "surrogate_waist_beta": [
+  2.38163200336503,
+  0.017628342181247567,
+  -0.10922078599382608,
+  0.1769297854742164
+ ],
+ "surrogate_neck_beta_H1": [
+  0.4402787804472303,
+  0.013417367692661985,
+  0.10759042968509913
+ ],
+ "n_coupons": 46,
+ "n_conditions": 19,
+ "policies": {
+  "baseline": {
+   "T_neck_c": 137.09533860113385,
+   "T_waist_c": 197.780425675885,
+   "T_max_c": 201.7256357209137,
+   "T_range_c": 68.35140132002182,
+   "T_neck_sd_c": 4.961887779646418,
+   "strength_pct_vs_baseline_median": 0.0,
+   "strength_pct_vs_baseline_90CI": [
+    0.0,
+    0.0
+   ]
+  },
+  "best_constant": {
+   "T_neck_c": 141.62364345849258,
+   "T_waist_c": 202.3087305332437,
+   "T_max_c": 206.25394057827253,
+   "T_range_c": 68.35140132002182,
+   "T_neck_sd_c": 4.872386014725947,
+   "strength_pct_vs_baseline_median": 15.397245036840456,
+   "strength_pct_vs_baseline_90CI": [
+    3.1093967443199144,
+    29.205809048590744
+   ]
+  },
+  "mpc_nozzle_fan": {
+   "T_neck_c": 165.38284368907156,
+   "T_waist_c": 201.34495115556848,
+   "T_max_c": 205.72972680696134,
+   "T_range_c": 44.07601959954091,
+   "T_neck_sd_c": 5.22703319402244,
+   "strength_pct_vs_baseline_median": 29.91181797132981,
+   "strength_pct_vs_baseline_90CI": [
+    6.582153811505634,
+    49.44109120553853
+   ]
+  },
+  "mpc_nozzle_fan_speed": {
+   "T_neck_c": 200.3943732407342,
+   "T_waist_c": 201.60663193928298,
+   "T_max_c": 207.40160646456576,
+   "T_range_c": 11.757357003120466,
+   "T_neck_sd_c": 2.2765902773303526,
+   "strength_pct_vs_baseline_median": 51.61792813693279,
+   "strength_pct_vs_baseline_90CI": [
+    0.7310813950820765,
+    90.5689907836082
+   ]
+  }
+ }
+}

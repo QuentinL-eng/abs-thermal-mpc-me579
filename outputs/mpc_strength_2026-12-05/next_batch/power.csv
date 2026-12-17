@@ -1,0 +1,9 @@
+contrast,n_a,n_b,mde_pct
+pm110 vs pc110 (neck heating at fan 5),5,5,11.4
+mpc110 vs bc110 (replicate),5,4,12.3
+neck heating main effect (pm+mpc vs pc+bc),10,9,7.7
+fan 5 vs fan 12 main effect (pc+pm vs bc+mpc),10,9,7.7
+"neck heating, pooled with B20261206C (+6 mpc, +5 bc)",16,14,6.0
+any flow-1.10 arm vs baseline,5,3,13.8
+best new arm vs B20261206C MPC (cross-batch),5,6,10.7
+33 per arm (size the report quoted for a 3 % effect),33,33,3.9
