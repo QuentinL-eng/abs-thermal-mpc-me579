@@ -447,23 +447,20 @@ para("Limitations and next steps.|Loads are relative, cross-sections are unmeasu
 
 # ------------------------------------------------------------------------------------------------ 7 reproducibility
 heading("7 Reproducibility Statement")
-para("Code and data.|Code, data and figures for this report are collected in one repository: ")
-p = d.paragraphs[-1]
-r = p.add_run("[repository and dataset link to be inserted before submission]")
-r.font.highlight_color = WD_COLOR_INDEX.YELLOW
-fmt(p)
-p.add_run(". It contains the print and IR logging code, the thermal model and MPC (with the plan files that were injected "
-          "into the G-code), the G-code hashes for every validation coupon, the raw bend-test logs with the runs "
-          "without a coupon, the IR frames and settled-frame tables for the 66 training coupons and the validation "
-          "prints, the per-coupon results, and the scripts that regenerate every figure, table and interval in this "
-          "report.")
-fmt(p)
-para("How to reproduce.|(1) Run the bend-test analysis, which reads the raw logs and writes the per-coupon table. (2) Run "
-     "the figure script, which writes every figure and a file with every number quoted here. (3) Run the report "
-     "builder. Intervals are Welch two-sample t intervals on the percent difference of means. The only random element "
-     "is the dot jitter in Figure 5. Software: Python 3 with NumPy, pandas, SciPy and Matplotlib. Settings, schedules "
-     "and G-code hashes are recorded so the validation prints can be repeated on a Prusa MK4S with the same ABS. Raw "
-     "data are provided as received, with the exclusions listed in Section 2.")
+para("Code and data.|Code, data and figures for this report are in one public repository: "
+     "https://github.com/QuentinL-eng/abs-thermal-mpc-me579. It contains the thermal model code and the trained ARX, the "
+     "MPC design code and the plan files that were injected into the G-code, the G-code for every validation coupon, the "
+     "IR frames and settled-frame tables for the 66 training coupons and the validation prints, the per-coupon "
+     "bend-test results and relative load curves, the image-network evaluation, and the scripts that regenerate every "
+     "figure, table and interval in this report.")
+para("How to reproduce.|From the repository, run the figure script (outputs/final_report/make_report_figs.py), which "
+     "writes every figure and a file with every number quoted here, then the report builder. Intervals are Welch "
+     "two-sample t intervals on the percent difference of means. The only random element is the dot jitter in Figure 5. "
+     "Software: Python 3 with NumPy, pandas, SciPy, scikit-learn and Matplotlib. Settings and schedules are recorded so "
+     "the validation prints can be repeated on a Prusa MK4S with the same ABS. The raw bend-test logs and the script "
+     "that reduces them to the per-coupon table are not in the repository; they are available on request, and the "
+     "reduced table is included. Webcam frames and trained network weights are omitted for size, and the exclusions "
+     "are listed in Section 2.")
 
 # ------------------------------------------------------------------------------------------------ references
 heading("References", True)

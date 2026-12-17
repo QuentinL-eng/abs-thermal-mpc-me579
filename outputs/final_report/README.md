@@ -8,7 +8,7 @@
 
 ## To fill in before submitting
 1. Poster title block: `Group [#]`. Report: nothing else on the cover is open.
-2. Report section 7 (yellow): the repository and dataset link. No repository exists yet; the statement describes what it should hold.
+2. Report section 7: link is filled in (https://github.com/QuentinL-eng/abs-thermal-mpc-me579). The repository copy lives in `../github_repo`; the raw bend-test logs are deliberately not in it.
 
 ## Rebuild
 Needs Python 3 with numpy, pandas, scipy, matplotlib; `python-docx` and `python-pptx` for the two builders.
